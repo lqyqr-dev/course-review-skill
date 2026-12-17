@@ -18,7 +18,7 @@
 把本目录放到 Claude Code 的个人技能目录：
 
 ```powershell
-git clone https://github.com/<你的用户名>/course-review-skill.git "$HOME/.claude/skills/course-review"
+git clone https://github.com/lqyqr-dev/course-review-skill.git "$HOME/.claude/skills/course-review"
 ```
 
 （或直接复制本文件夹到 `~/.claude/skills/course-review`。）重启 Claude Code 后生效。
